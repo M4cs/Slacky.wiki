@@ -3,7 +3,9 @@
 - Home
 - Custom Plugins
 - Custom Replies
+- Installation
 - Listeners
+- Plugin Packs
 
 
 # Slacky

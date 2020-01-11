@@ -1,9 +1,10 @@
 # Table of Contents
 
 - Home
-- Plugin Packs
-- Listeners
 - Custom Plugins
+- Custom Replies
+- Listeners
+
 
 # Slacky
 The First Python Selfbot for Slack Workspaces

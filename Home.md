@@ -1,6 +1,7 @@
 # Table of Contents
 
 - Home
+- Plugin Packs
 - Listeners
 - Custom Plugins
 

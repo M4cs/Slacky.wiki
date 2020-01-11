@@ -22,6 +22,8 @@ Using Docker (Much Easier Solution IMO)
 python3 -m slacky
 # Run again using Docker
 docker-compose up --build
+# After first
+docker-compose up
 ```
 
 **Configuration Setup:**

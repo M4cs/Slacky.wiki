@@ -24,4 +24,6 @@ The `delete` command will take an ID number from the `customrs list` command. Yo
 
 Below you can see an example of the usage for this feature.
 
-*Coming Soon*
+<p align="center">
+  <center><img src="https://github.com/M4cs/Slacky/blob/master/customrs.gif">
+</p>

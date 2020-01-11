@@ -1,5 +1,3 @@
-### Creating Custom Plugins:
-
 Creating custom commands and plugins are easy for Slacky. All plugins are written in Python and you can see an example for yourself in `slacky/plugins/custom/example.py`. To create your own plugin follow these steps:
 
 First, create a file in `slacky/plugins/custom/` with the name of your plugin. This file can hold one or multiple commands, you can also use a folder but that will get more complicated for imports. We will call this file `plugin.py` for now. In this `plugin.py` you will want to follow the format of the current example in the repo for obtaining msg and channel data. Below is the example plugin available already:

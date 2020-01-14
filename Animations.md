@@ -17,5 +17,7 @@ This will output an animation that looks like it's typing the name max after say
 
 To run an animation simply run:
 ```
-~ani <animation name without .txt>
+~ani <animation name without .txt> <loop count>
 ```
+
+Loop count is the number of times you want it to loop. Default is run one time.

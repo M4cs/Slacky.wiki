@@ -1,8 +1,9 @@
+## Getting Started:
+
 **Requirements:**
-- Python 3
+- Python 3.6+
 - Slack
 - Internet Connection
-- Server or Herokuapp Knowledge for Always on Bot
 
 **Installing:**
 
@@ -13,22 +14,23 @@ git clone https://github.com/M4cs/Slacky
 cd Slacky/
 pip3 install -r requirements.txt
 python3 -m slacky
+
+# From a new/diff config file
+python3 -m slacky --config workspace2.json
 ```
 
-Using Docker (Much Easier Solution IMO)
+Using Docker (Only works with 1 config file)
 
 ```
 # Run once to setup Config
 python3 -m slacky
 # Run again using Docker
-docker-compose up --build
-# After first
 docker-compose up
 ```
 
 **Configuration Setup:**
 
-The bot reads from a config file. This config file will be generated through the wizard if you have not already made one. Below are links for grabbing the information needed for the config:
+The bot reads from a config file. This config file will be generated through the wizard if you have not already made one. If you specify a new filename with the `--config` command that config file will be loaded and if it cannot be found, that config file will be created and you'll go through the wizard again. Below are links for grabbing the information needed for the config:
 
 **Default Prefix (Use ~setprefix or set in config on startup to change):** `~`
 

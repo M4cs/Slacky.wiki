@@ -39,16 +39,8 @@ This plugin simply updates your message to say "This command is an example custo
 
 **Installing Your New Plugin:**
 
-Go to `slacky/plugins/custom/__init__.py` and import your plugin(s) inside of it. If you have a plugin inside a file called `plugin.py` you can import it with `from .plugin import *`. This will allow the main plugin fil*e to automatically import your commands.
+Go to `slacky/plugins/custom/__init__.py` and import your plugin(s) inside of it. If you have a plugin inside a file called `plugin.py` you can import it with `from .plugin import *`. This will allow the main plugin file to automatically import your commands.
 
-Now you have to register your command with your RTMClient. To do so go into `slacky/__main__.py` and go to the bottom where you see the example plugin loaded. You can then register your plugin with something like this:
-
-```python
-# Function name of command: custom_plugin
-
-@slack.RTMClient.run_on(event='message')
-def _custom_plugin(**payload):
-    return custom_plugin(**payload)
-```
+Now you have to register your command with your RTMClient. To do so go into `slacky/__main__.py` and go to the bottom where you see the example plugin loaded. You can then register your plugin in the `Commands` class which has a `commands` dictionary attribute. Each command name is mapped to a function. Simply map your custom function to a new name. 
 
 Now restart the bot and you will have loaded your custom plugin!

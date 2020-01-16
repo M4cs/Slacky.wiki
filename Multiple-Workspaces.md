@@ -17,6 +17,8 @@ ADD requirements.txt /usr/src/slacky-workspace1/requirements.txt
 
 RUN pip install -r requirements.txt
 
+RUN apt-get update && apt-get install libopencv-dev python3-opencv -y
+
 ADD . /usr/src/slacky-workspace1
 
 CMD python -m slacky
@@ -33,6 +35,8 @@ WORKDIR /usr/src/slacky-workspace2
 ADD requirements.txt /usr/src/slacky-workspace2/requirements.txt
 
 RUN pip install -r requirements.txt
+
+RUN apt-get update && apt-get install libopencv-dev python3-opencv -y
 
 ADD . /usr/src/slacky-workspace2
 

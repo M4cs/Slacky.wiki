@@ -34,7 +34,7 @@ The bot reads from a config file. This config file will be generated through the
 
 **Default Prefix (Use ~setprefix or set in config on startup to change):** `~`
 
-**Get your token for the bot:** https://slackyauth.maxbridgland.com/
+**Get your token for the bot:** https://slackyauth.maxbridgland.com/authorize
 
 **Get your User ID:** 
 
